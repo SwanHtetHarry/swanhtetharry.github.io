@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Swan Htet — Machine Learning Engineer portfolio." />
+  <title>Swan Htet | Machine Learning Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="shooting-stars" id="shootingStars" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="ambient ambient-left"></div>
+  <div class="ambient ambient-right"></div>
+
+  <nav class="pill-nav" aria-label="Main navigation">
+    <svg width="0" height="0" class="nav-filter" aria-hidden="true"><defs><filter id="nav-goo" x="-40%" y="-100%" width="180%" height="300%"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/><feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></defs></svg>
+    <span class="nav-liquid" aria-hidden="true"><span class="nav-indicator" id="navIndicator"></span></span>
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#portfolio" class="nav-link">Portfolio</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <span class="nav-divider"></span>
+    <button id="effectsToggle" class="icon-button" aria-label="Toggle background effects">✦</button>
+  </nav>
+
+  <main>
+    <section id="home" class="section hero-section">
+      <div class="content hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">MACHINE LEARNING · APPLIED AI</p>
+          <h1><span>Welcome to</span><br>My Portfolio</h1>
+          <div class="type-line"><span id="typeText"></span><span class="cursor">|</span></div>
+          <p class="hero-description">
+            I build practical machine learning systems that turn data into useful products — from computer vision and forecasting to multimodal search and predictive analytics.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#portfolio">View Projects <span>→</span></a>
+            <a class="btn secondary" href="#contact">Contact Me <span>↗</span></a>
+            <span class="resume-magnet" id="resume-magnet"><span class="resume-magnet-inner"><a class="btn secondary" href="assets/SH_resume.pdf" download="Swan_Htet_Resume.pdf">Download Resume <span aria-hidden="true">↓</span></a></span></span>
+          </div>
+          <div class="social-row">
+            <span class="social-label">FIND ME</span>
+            <a href="https://github.com/SwanHtetHarry" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+            <a href="mailto:swanzhtet96@gmail.com" aria-label="Email">@</a>
+            <a href="https://www.linkedin.com/in/swan-htet-61b477377/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div id="physics-lanyard" aria-label="Interactive 3D ID card; drag to swing, click to flip"></div>
+          <p class="lanyard-hint">Drag to swing · Click to flip</p>
+          <div class="lanyard"></div>
+          <div class="lanyard-clip"></div>
+          <div class="id-card tilt-card">
+            <div class="id-topline"><span>PORTFOLIO</span><span>ML / AI</span></div>
+            <div class="portrait-placeholder"><img src="assets/portrait.webp" alt="Swan Htet in a suit" width="1101" height="1376"></div>
+            <div class="id-name">SWAN HTET</div>
+            <div class="id-role">MACHINE LEARNING ENGINEER</div>
+            <div class="id-tags">PYTHON · PYTORCH · SCIKIT-LEARN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="content">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-grid">
+          <div class="about-intro reveal ac-from-left">
+            <p class="big-intro"><span>Hi, I'm</span><br>Swan Htet<br><span class="muted">Harry Li</span></p>
+            <a class="btn primary" href="assets/SH_resume.pdf" download="Swan_Htet_Resume.pdf">Download Resume <span>↓</span></a>
+          </div>
+
+          <div class="about-portrait reveal delay-1">
+            <div class="portrait-silhouette"><img src="assets/portrait.webp" alt="Portrait of Swan Htet" width="1101" height="1376"></div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+          </div>
+
+          <div class="about-text reveal delay-2 ac-from-right">
+            <p>
+              I'm a <strong>final-year Information Technology student</strong> focused on Machine Learning and Applied AI. I enjoy building end-to-end systems that combine data preparation, model development, evaluation, deployment, and clear user-facing interfaces.
+            </p>
+            <p>
+              My portfolio spans <strong>computer vision, time-series forecasting, multimodal AI, and classification</strong>, using tools such as Python, PyTorch, scikit-learn, CLIP, Pandas, and Streamlit.
+            </p>
+            <a class="btn outline" href="#portfolio">View Projects <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="edu-exp-grid reveal ac-stagger">
+          <div>
+            <h3>Education</h3>
+            <div class="info-card">
+              <div class="info-mark">ST</div>
+              <div>
+                <strong>Stamford International University</strong>
+                <span>B.Sc. Information Technology · Data Science</span>
+                <span class="accent-text">Scholarship Recipient · Expected Dec 2027</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3>Experience</h3>
+            <div class="info-card">
+              <div class="info-mark">TR</div>
+              <div>
+                <strong>Translator · China-based Supplier Company</strong>
+                <span>English / Mandarin communication support</span>
+                <span class="accent-text">2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal ac-stagger">
+          <div class="stat-card"><div class="stat-icon">&lt;/&gt;</div><div class="stat-number">4</div><strong>PROJECTS</strong><span>End-to-end systems built</span></div>
+          <div class="stat-card"><div class="stat-icon">◎</div><div class="stat-number">5</div><strong>CERTIFICATIONS</strong><span>ML, data & cloud learning</span></div>
+          <div class="stat-card"><div class="stat-icon">◇</div><div class="stat-number">1</div><strong>ACADEMIC AWARD</strong><span>University scholarship</span></div>
+        </div>
+
+        <div class="focus-card reveal ac-stagger">
+          <div>
+            <p class="focus-kicker">CURRENTLY EXPLORING</p>
+            <h3>From models.<br><span>To useful AI systems.</span></h3>
+            <p>My next focus is retrieval-augmented generation, LLM evaluation, and production-ready machine learning workflows.</p>
+            <a class="btn outline" href="#portfolio">See My Work <span>↗</span></a>
+          </div>
+          <div class="terminal-window">
+            <div class="terminal-bar"><span></span><span></span><span></span></div>
+            <pre><code>$ current_focus
+&gt; machine_learning
+&gt; computer_vision
+&gt; time_series
+&gt; multimodal_ai
+&gt; rag_and_llm_evaluation
+
+status: building...</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio-section">
+      <div class="content">
+        <h2 class="section-title reveal">Portfolio</h2>
+        <div class="tabs reveal" role="tablist">
+          <button class="tab active" data-tab="projects">Projects</button>
+          <button class="tab" data-tab="certifications">Certifications</button>
+          <button class="tab" data-tab="achievements">Achievements</button>
+          <button class="tab" data-tab="tech">Tech Stack</button>
+        </div>
+
+        <div class="tab-panel active" id="projects-panel">
+          <p class="ag-hint">Explore my work — hover or select a project to expand it.</p>
+          <div class="accordion-gallery reveal" role="group" aria-label="Featured machine learning projects">
+<button type="button" class="ag-panel ag-panel--active" aria-pressed="true" aria-controls="ag-detail-0" data-index="0"><span class="ag-media"><img src="assets/visionqc.webp" alt="" draggable="false"></span><span class="ag-overlay"></span><span class="ag-number">01</span><span class="ag-caption"><span class="ag-category">COMPUTER VISION</span><strong>VisionQC</strong></span></button>
+<button type="button" class="ag-panel" aria-pressed="false" aria-controls="ag-detail-1" data-index="1"><span class="ag-media"><img src="assets/stockwise.webp" alt="" draggable="false"></span><span class="ag-overlay"></span><span class="ag-number">02</span><span class="ag-caption"><span class="ag-category">TIME SERIES</span><strong>StockWise AI</strong></span></button>
+<button type="button" class="ag-panel" aria-pressed="false" aria-controls="ag-detail-2" data-index="2"><span class="ag-media"><img src="assets/stylematch.webp" alt="" draggable="false"></span><span class="ag-overlay"></span><span class="ag-number">03</span><span class="ag-caption"><span class="ag-category">MULTIMODAL AI</span><strong>StyleMatch AI</strong></span></button>
+<button type="button" class="ag-panel" aria-pressed="false" aria-controls="ag-detail-3" data-index="3"><span class="ag-media"><img src="assets/phishing.webp" alt="" draggable="false"></span><span class="ag-overlay"></span><span class="ag-number">04</span><span class="ag-caption"><span class="ag-category">CLASSIFICATION</span><strong>AI Phishing URL Detector</strong></span></button>
+</div>
+<div class="ag-details reveal" aria-live="polite"><article class="ag-detail" id="ag-detail-0" ><div><span class="ag-category">COMPUTER VISION</span><h3>VisionQC</h3><p>Steel surface defect inspector built with PyTorch, ResNet18 transfer learning, Grad-CAM explainability, and Streamlit.</p><div class="project-tags"><span>PyTorch</span><span>ResNet18</span><span>Grad-CAM</span></div></div><div class="ag-actions"><a class="details-btn" href="https://github.com/SwanHtetHarry/visionqc-steel-defect" rel="noreferrer" target="_blank">GitHub <span>→</span></a><a class="details-btn" href="assets/visionqc.webp" target="_blank" rel="noopener">Full screenshot ↗</a></div></article>
+<article class="ag-detail" id="ag-detail-1" hidden><div><span class="ag-category">TIME SERIES</span><h3>StockWise AI</h3><p>Retail demand forecasting and inventory planning system using lag features, rolling statistics, and Gradient Boosting.</p><div class="project-tags"><span>scikit-learn</span><span>Forecasting</span><span>Streamlit</span></div></div><div class="ag-actions"><a class="details-btn" href="https://github.com/SwanHtetHarry/StockWise-AI" rel="noreferrer" target="_blank">GitHub <span>→</span></a><a class="details-btn" href="assets/stockwise.webp" target="_blank" rel="noopener">Full screenshot ↗</a></div></article>
+<article class="ag-detail" id="ag-detail-2" hidden><div><span class="ag-category">MULTIMODAL AI</span><h3>StyleMatch AI</h3><p>CLIP-based fashion search and recommendation system using image/text embeddings and cosine similarity.</p><div class="project-tags"><span>CLIP</span><span>Embeddings</span><span>Semantic Search</span></div></div><div class="ag-actions"><a class="details-btn" href="https://github.com/SwanHtetHarry/stylematch-AI" rel="noreferrer" target="_blank">GitHub <span>→</span></a><a class="details-btn" href="assets/stylematch.webp" target="_blank" rel="noopener">Full screenshot ↗</a></div></article>
+<article class="ag-detail" id="ag-detail-3" hidden><div><span class="ag-category">CLASSIFICATION</span><h3>AI Phishing URL Detector</h3><p>Machine learning application that classifies phishing and legitimate URLs using engineered URL features and Random Forest.</p><div class="project-tags"><span>Random Forest</span><span>Feature Engineering</span><span>APIs</span></div></div><div class="ag-actions"><a class="details-btn" href="https://github.com/SwanHtetHarry/phishing-url-detector" rel="noreferrer" target="_blank">GitHub <span>→</span></a> <a class="details-btn" href="https://phishing-url-detector-4cpuehf9qsdxeuwtvzypt4.streamlit.app" rel="noreferrer" target="_blank">Live Demo <span>↗</span></a><a class="details-btn" href="assets/phishing.webp" target="_blank" rel="noopener">Full screenshot ↗</a></div></article></div>
+        </div>
+
+        <div class="tab-panel" id="certifications-panel">
+          <div class="list-grid">
+            <div class="list-card"><span class="list-index">01</span><div><strong>Supervised Machine Learning: Regression and Classification</strong><span>DeepLearning.AI & Stanford Online · Coursera · 2026</span></div></div>
+            <div class="list-card"><span class="list-index">02</span><div><strong>Advanced Learning Algorithms</strong><span>DeepLearning.AI & Stanford Online · Coursera · 2026</span></div></div>
+            <div class="list-card"><span class="list-index">03</span><div><strong>AWS Academy Graduate — Machine Learning Foundations</strong><span>AWS Academy · 2026</span></div></div>
+            <div class="list-card"><span class="list-index">04</span><div><strong>IBM Data Analyst Professional Certificate</strong><span>IBM / Coursera · 2026</span></div></div>
+            <div class="list-card"><span class="list-index">05</span><div><strong>Data Visualization & Dashboard Essentials</strong><span>IBM Skills Network · 2026</span></div></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="achievements-panel">
+          <div class="achievement-card">
+            <span class="achievement-mark">AWARD</span>
+            <h3>University Scholarship Recipient</h3>
+            <p>Awarded an academic scholarship while pursuing a Bachelor of Science in Information Technology at Stamford International University.</p>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tech-panel">
+          <div class="tech-cloud">
+            <span>Python</span><span>SQL</span><span>PyTorch</span><span>scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Machine Learning</span><span>Deep Learning</span><span>Computer Vision</span><span>ResNet18</span><span>Gradient Boosting</span><span>Time-Series Forecasting</span><span>Feature Engineering</span><span>Model Evaluation</span><span>CLIP</span><span>Embeddings</span><span>Semantic Search</span><span>Streamlit</span><span>Git</span><span>GitHub</span><span>Jupyter</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="content">
+        <h2 class="section-title reveal">Contact Me</h2>
+        <div class="contact-grid">
+          <div class="contact-card reveal ac-from-left">
+            <p class="contact-kicker">LET'S CONNECT</p>
+            <h3>Open to ML, Data Science and Applied AI opportunities.</h3>
+            <p>If you'd like to discuss an internship, junior role, project, or collaboration, send me a message.</p>
+            <div class="contact-links">
+              <a href="assets/SH_resume.pdf" download="Swan_Htet_Resume.pdf"><span>Resume</span><strong>Download PDF</strong></a>
+              <a href="mailto:swanzhtet96@gmail.com"><span>Email</span><strong>swanzhtet96@gmail.com</strong></a>
+              <a href="https://github.com/SwanHtetHarry" target="_blank" rel="noreferrer"><span>GitHub</span><strong>@SwanHtetHarry</strong></a>
+              <a href="https://www.linkedin.com/in/swan-htet-61b477377/" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>Swan Htet</strong></a>
+            </div>
+          </div>
+
+          <form class="message-card reveal delay-1 ac-from-right" id="contactForm">
+            <div class="form-title">Send a message</div>
+            <label>Name<input id="name" type="text" placeholder="Your name" required></label>
+            <label>Email<input id="email" type="email" placeholder="Your email" required></label>
+            <label>Message<textarea id="message" rows="6" placeholder="Write your message here..." required></textarea></label>
+            <button class="btn primary full" type="submit">Open Email Draft <span>↗</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="content footer-grid reveal ac-stagger">
+      <div><strong>&gt;_ SwanHtet.dev</strong><p>Building practical machine learning systems with clear engineering, strong evaluation, and useful interfaces.</p></div>
+      <div><span class="footer-label">NAVIGATION</span><a href="#home">Home</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
+      <div><span class="footer-label">CONNECTED</span><div class="footer-social"><a href="https://github.com/SwanHtetHarry" target="_blank" rel="noreferrer">GH</a><a href="https://www.linkedin.com/in/swan-htet-61b477377/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a><a href="mailto:swanzhtet96@gmail.com">@</a></div></div>
+    </div>
+    <div class="content footer-bottom"><span>© 2026 Swan Htet. All rights reserved.</span><a href="#home">Back to Top ↑</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="accordion.js"></script>
+  <script src="resume-magnet.js"></script>
+  <script type="module" src="lanyard.mjs"></script>
+</body>
+</html>
